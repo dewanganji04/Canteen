@@ -1,0 +1,19 @@
+# Ignore SOP PDF
+Cafe refund SOP.pdf
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
